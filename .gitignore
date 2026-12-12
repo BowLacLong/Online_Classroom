@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (NEVER commit .env)
+.env
+*.env
+server/.env
+client/.env
+!.env.example
+!server/.env.example
+
+# Build & Logs
+dist/
+build/
+client/dist/
+logs/
+*.log
+npm-debug.log*
+
+# Uploaded files (keep directory placeholder & seeded sample files if any)
+server/uploads/*
+!server/uploads/.gitkeep
+!server/uploads/sample-*.pdf
+
+# MongoDB local data if placed inside project
+data/
+db_data/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
