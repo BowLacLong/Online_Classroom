@@ -36,9 +36,6 @@ Online Classroom/
 ├── .gitignore
 ├── package.json
 ├── README.md
-├── docs/
-│   ├── Bao_cao_Tieu_luan_Online_Classroom.pdf
-│   └── screenshots/
 ├── server/
 │   ├── config/          # Kết nối MongoDB
 │   ├── controllers/     # Logic xử lý nghiệp vụ
